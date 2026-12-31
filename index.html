@@ -1131,70 +1131,144 @@
       min-width: 122px;
     }
 
-    /* ===== Student Testimonials (Written Quotes) ===== */
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      align-items: stretch;
+    /* ===== Student Testimonials (Infinite 5s Marquee Carousel) ===== */
+    .testimonial-marquee {
+      max-width: 780px;
+      margin: 0 auto;
+      position: relative;
     }
 
-    .testimonial-card {
-      background: var(--sand);
-      border: 1px solid var(--line-light);
+    .testimonial-viewport {
+      overflow: hidden;
       border-radius: var(--r-lg);
-      padding: 32px 28px;
+      border: 1px solid var(--line-light);
+      background: var(--sand);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .testimonial-track {
+      display: flex;
+      transition: transform 0.7s var(--ease-brand);
+      will-change: transform;
+    }
+
+    .testimonial-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      padding: clamp(36px, 5vw, 52px) clamp(28px, 5vw, 56px);
+      text-align: center;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-      transition: transform 0.3s var(--ease-brand), box-shadow 0.3s ease;
-    }
-
-    .testimonial-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--card-lift);
+      align-items: center;
+      justify-content: center;
+      min-height: 270px;
     }
 
     .testimonial-quote-mark {
       font-family: var(--font-serif);
-      font-size: 52px;
-      line-height: 0.7;
+      font-size: 62px;
+      line-height: 0.65;
       color: var(--purple);
-      margin-bottom: 12px;
+      margin-bottom: 18px;
     }
 
     .testimonial-text {
       font-family: var(--font-serif);
       font-weight: 300;
       font-style: normal;
-      font-size: 20px;
-      line-height: 1.45;
+      font-size: clamp(22px, 2.6vw, 28px);
+      line-height: 1.4;
       color: var(--ink);
+      max-width: 620px;
+      margin-bottom: 26px;
     }
 
     .testimonial-meta {
       padding-top: 16px;
       border-top: 1px solid var(--line-light);
+      min-width: 180px;
     }
 
     .testimonial-name {
       font-family: var(--font-display);
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 700;
       color: var(--ink);
     }
 
     .testimonial-source {
-      font-size: 13px;
+      font-size: 13.5px;
       color: var(--ink-muted);
-      margin-top: 2px;
+      margin-top: 3px;
     }
 
-    @media (max-width: 960px) {
-      .testimonials-grid {
-        grid-template-columns: 1fr;
-      }
+    .testimonial-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .testimonial-nav {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--line-light);
+      background: var(--white);
+      color: var(--ink);
+      font-size: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .testimonial-nav:hover {
+      background: var(--purple);
+      color: var(--white);
+      border-color: var(--purple);
+    }
+
+    .testimonial-dots {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .testimonial-dot {
+      width: 28px;
+      height: 5px;
+      border-radius: var(--r-pill);
+      border: 0;
+      padding: 0;
+      background: var(--line-light);
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .testimonial-dot::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--purple);
+      transform-origin: left;
+      transform: scaleX(0);
+    }
+
+    .testimonial-dot.is-active::after {
+      animation: testimonialFill 5s linear forwards;
+    }
+
+    .testimonial-marquee.is-paused .testimonial-dot.is-active::after {
+      animation-play-state: paused;
+    }
+
+    @keyframes testimonialFill {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
     }
 
     .tick {
@@ -1945,39 +2019,43 @@
         <p>Written reflections from students who attended Re:Set Edge sessions.</p>
       </div>
 
-      <div class="testimonials-grid">
-        <article class="testimonial-card">
-          <div>
-            <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
-            <p class="testimonial-text">[Written quote to be added from the Nalanda workshop testimonial footage.]</p>
-          </div>
-          <div class="testimonial-meta">
-            <div class="testimonial-name">[Student Name]</div>
-            <div class="testimonial-source">Nalanda Workshop</div>
-          </div>
-        </article>
+      <div class="testimonial-marquee" id="testimonial-marquee" aria-roledescription="carousel" aria-label="Student testimonials">
+        <div class="testimonial-viewport">
+          <div class="testimonial-track" id="testimonial-track">
+            <article class="testimonial-slide">
+              <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="testimonial-text">[Written quote 1 to be added from the Nalanda workshop testimonial footage.]</p>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">[Student Name 1]</div>
+                <div class="testimonial-source">Nalanda Workshop</div>
+              </div>
+            </article>
 
-        <article class="testimonial-card">
-          <div>
-            <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
-            <p class="testimonial-text">[Written quote to be added from the Nalanda workshop testimonial footage.]</p>
-          </div>
-          <div class="testimonial-meta">
-            <div class="testimonial-name">[Student Name]</div>
-            <div class="testimonial-source">Nalanda Workshop</div>
-          </div>
-        </article>
+            <article class="testimonial-slide">
+              <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="testimonial-text">[Written quote 2 to be added from the Nalanda workshop testimonial footage.]</p>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">[Student Name 2]</div>
+                <div class="testimonial-source">Nalanda Workshop</div>
+              </div>
+            </article>
 
-        <article class="testimonial-card">
-          <div>
-            <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
-            <p class="testimonial-text">[Written quote to be added from the Nalanda workshop testimonial footage.]</p>
+            <article class="testimonial-slide">
+              <div class="testimonial-quote-mark" aria-hidden="true">&ldquo;</div>
+              <p class="testimonial-text">[Written quote 3 to be added from the Nalanda workshop testimonial footage.]</p>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">[Student Name 3]</div>
+                <div class="testimonial-source">Nalanda Workshop</div>
+              </div>
+            </article>
           </div>
-          <div class="testimonial-meta">
-            <div class="testimonial-name">[Student Name]</div>
-            <div class="testimonial-source">Nalanda Workshop</div>
-          </div>
-        </article>
+        </div>
+
+        <div class="testimonial-controls">
+          <button type="button" class="testimonial-nav" id="testimonial-prev" aria-label="Previous testimonial">&larr;</button>
+          <div class="testimonial-dots" id="testimonial-dots" role="tablist" aria-label="Choose testimonial"></div>
+          <button type="button" class="testimonial-nav" id="testimonial-next" aria-label="Next testimonial">&rarr;</button>
+        </div>
       </div>
     </div>
   </section>
@@ -2250,6 +2328,107 @@
           });
         }, { threshold: 0.6 });
         counters.forEach(function (el) { countObs.observe(el); });
+      }
+
+      // Infinite 5-second testimonial marquee carousel
+      var tMarquee = document.getElementById('testimonial-marquee');
+      var tTrack = document.getElementById('testimonial-track');
+      var tDotsWrap = document.getElementById('testimonial-dots');
+      var tPrev = document.getElementById('testimonial-prev');
+      var tNext = document.getElementById('testimonial-next');
+      if (tMarquee && tTrack && tDotsWrap) {
+        var origSlides = Array.prototype.slice.call(tTrack.children);
+        var total = origSlides.length;
+        if (total > 1) {
+          // Clone first slide at end for seamless infinite loop
+          var firstClone = origSlides[0].cloneNode(true);
+          firstClone.setAttribute('aria-hidden', 'true');
+          tTrack.appendChild(firstClone);
+
+          var idx = 0;
+          var timer = null;
+          var paused = false;
+          var dots = [];
+
+          for (var d = 0; d < total; d++) {
+            (function (dotIdx) {
+              var btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = 'testimonial-dot' + (dotIdx === 0 ? ' is-active' : '');
+              btn.setAttribute('aria-label', 'Show testimonial ' + (dotIdx + 1));
+              btn.addEventListener('click', function () {
+                goTo(dotIdx);
+                restartTimer();
+              });
+              tDotsWrap.appendChild(btn);
+              dots.push(btn);
+            })(d);
+          }
+
+          function updateDots(activeIdx) {
+            var realIdx = activeIdx % total;
+            dots.forEach(function (dot, i) {
+              dot.classList.remove('is-active');
+              if (i === realIdx) {
+                void dot.offsetWidth;
+                dot.classList.add('is-active');
+              }
+            });
+          }
+
+          function goTo(newIdx) {
+            idx = newIdx;
+            tTrack.style.transition = prefersReduced ? 'none' : 'transform 0.7s var(--ease-brand)';
+            tTrack.style.transform = 'translate3d(-' + (idx * 100) + '%, 0, 0)';
+            updateDots(idx);
+          }
+
+          function nextSlide() {
+            goTo(idx + 1);
+          }
+
+          function prevSlide() {
+            if (idx === 0) {
+              tTrack.style.transition = 'none';
+              idx = total;
+              tTrack.style.transform = 'translate3d(-' + (idx * 100) + '%, 0, 0)';
+              void tTrack.offsetWidth;
+            }
+            goTo(idx - 1);
+          }
+
+          tTrack.addEventListener('transitionend', function () {
+            if (idx >= total) {
+              tTrack.style.transition = 'none';
+              idx = 0;
+              tTrack.style.transform = 'translate3d(0, 0, 0)';
+            }
+          });
+
+          function restartTimer() {
+            if (timer) clearInterval(timer);
+            if (!prefersReduced && !paused) {
+              timer = setInterval(nextSlide, 5000);
+            }
+          }
+
+          if (tNext) tNext.addEventListener('click', function () { nextSlide(); restartTimer(); });
+          if (tPrev) tPrev.addEventListener('click', function () { prevSlide(); restartTimer(); });
+
+          tMarquee.addEventListener('mouseenter', function () {
+            paused = true;
+            tMarquee.classList.add('is-paused');
+            if (timer) clearInterval(timer);
+          });
+          tMarquee.addEventListener('mouseleave', function () {
+            paused = false;
+            tMarquee.classList.remove('is-paused');
+            updateDots(idx);
+            restartTimer();
+          });
+
+          restartTimer();
+        }
       }
     })();
   </script>
