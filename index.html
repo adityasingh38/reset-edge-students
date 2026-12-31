@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Re:Set Edge for Students &amp; Graduates | Career Readiness Programmes</title>
+<meta name="description" content="From your first job application to your first 100 days at work. Practical, psychology-informed career-readiness programmes for Indian students and graduates.">
+<style>
+  /* ===== Exact self-hosted @font-face files from yourdailyreset.com ===== */
+  @font-face{font-family:"Gilroy";src:url("./fonts/Gilroy-Light-hEI8onUH.woff2") format("woff2");font-weight:300;font-style:normal;font-display:block}
+  @font-face{font-family:"Gilroy";src:url("./fonts/Gilroy-Regular-CVXeGQkF.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+  @font-face{font-family:"Gilroy";src:url("./fonts/Gilroy-Medium-BC0wBBCc.woff2") format("woff2");font-weight:500;font-style:normal;font-display:block}
+  @font-face{font-family:"Gilroy";src:url("./fonts/Gilroy-SemiBold-BhgJUfDm.woff2") format("woff2");font-weight:600;font-style:normal;font-display:block}
+  @font-face{font-family:"Gilroy";src:url("./fonts/Gilroy-Bold-CNa4ciVH.woff2") format("woff2");font-weight:700;font-style:normal;font-display:block}
+  @font-face{font-family:"Satoshi";src:url("./fonts/Satoshi-Light-C9iAk3DE.woff2") format("woff2");font-weight:300;font-style:normal;font-display:block}
+  @font-face{font-family:"Satoshi";src:url("./fonts/Satoshi-Regular-gWiUY9X2.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+  @font-face{font-family:"Satoshi";src:url("./fonts/Satoshi-Medium-DznxFZF-.woff2") format("woff2");font-weight:500;font-style:normal;font-display:block}
+  @font-face{font-family:"Satoshi";src:url("./fonts/Satoshi-Bold-CQuplGc7.woff2") format("woff2");font-weight:700;font-style:normal;font-display:block}
+  @font-face{font-family:"Satoshi";src:url("./fonts/Satoshi-Italic-HI5riO6c.woff2") format("woff2");font-weight:400;font-style:italic;font-display:block}
+  @font-face{font-family:"Satoshi";src:url("./fonts/Satoshi-LightItalic-BFr0uENg.woff2") format("woff2");font-weight:300;font-style:italic;font-display:block}
+  @font-face{font-family:"IvyPresto Headline";src:url("./fonts/IvyPrestoHeadline-Light-bz3VcQak.woff2") format("woff2");font-weight:300;font-style:normal;font-display:block}
+  @font-face{font-family:"IvyPresto Headline";src:url("./fonts/IvyPrestoHeadline-Light-bz3VcQak.woff2") format("woff2");font-weight:400;font-style:normal;font-display:block}
+
+  /* ===== Authentic yourdailyreset.com Design Tokens ===== */
+  :root {
+    --purple: #7e31d0;
+    --purple-dark: #6a24b6;
+    --purple-soft: #f5effd;
+    --orange: #ff6524;
+    --orange-dark: #e65416;
+    --peach: #ffba9d;
+    --peach-soft: #fff5f0;
+    --ink: #1c1c1c;
+    --ink-muted: #555555;
+    --sand: #f3f3f2;
+    --line: #989898;
+    --line-soft: #adadad;
+    --line-light: #e6e4e2;
+    --white: #ffffff;
+
+    /* Native theme fonts loaded directly from yourdailyreset.com .woff2 files */
+    --font-display: "Gilroy", system-ui, -apple-system, sans-serif;
+    --font-serif: "IvyPresto Headline", Georgia, serif;
+    --font-body: "Satoshi", system-ui, -apple-system, sans-serif;
+
+    --r-sm: 12px;
+    --r-md: 17px;
+    --r-lg: 28px;
+    --r-xl: 50px;
+    --r-pill: 999px;
+
+    --shadow-sm: 0 10px 30px rgba(28, 28, 28, 0.08);
+    --shadow-md: 0 12px 32px rgba(28, 28, 28, 0.12);
+    --card-lift: 0 14px 32px -12px rgba(30, 20, 60, 0.18);
+
+    --btn-sm: 40px;
+    --btn-md: 48px;
+    --btn-lg: 56px;
+
+    --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+    --container: 1216px;
+    --gutter: clamp(18px, 4.5vw, 48px);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+  .lenis.lenis-stopped { overflow: hidden; }
+  body {
+    font-family: var(--font-body);
+    color: var(--ink);
+    background: var(--white);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  .container {
+    width: 100%;
+    max-width: calc(var(--container) + var(--gutter) * 2);
+    margin: 0 auto;
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+
+  .container > *,
+  .hero-grid > *,
+  .why-grid > *,
+  .tiers-grid > *,
+  .clarity-card > *,
+  .calls-grid > *,
+  .stats-stack > *,
+  .footer-grid > * { min-width: 0; }
+
+  /* ===== Typography matching yourdailyreset.com ===== */
+  h1, .display-serif {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: clamp(42px, 5.2vw, 68px);
+    line-height: 1.07;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(30px, 3.6vw, 46px);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .serif-sub {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-style: normal;
+  }
+
+  /* ===== Buttons matching exact yourdailyreset.com .btn ===== */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: var(--btn-md);
+    min-width: 128px;
+    padding: 0 28px;
+    border-radius: var(--r-pill);
+    border: 1.5px solid transparent;
+    cursor: pointer;
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    transition: transform 0.3s var(--ease-brand), box-shadow 0.3s ease, background-color 0.35s var(--ease-brand), color 0.35s var(--ease-brand), filter 0.25s ease;
+    white-space: nowrap;
+  }
+  .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px #1c1c1c24; filter: brightness(1.04); }
+  .btn-sm { height: var(--btn-sm); padding: 0 18px; font-size: 18px; min-width: 0; }
+  .btn-lg { height: var(--btn-lg); padding: 0 32px; font-size: 21px; }
+  .btn-purple { background: var(--purple); color: var(--white); }
+  .btn-purple:hover { background: var(--purple-dark); }
+  .btn-orange { background: var(--orange); color: var(--white); }
+  .btn-orange:hover { background: var(--orange-dark); }
+  .btn-white { background: var(--white); color: var(--ink); }
+  .btn-white:hover { background: var(--orange); color: var(--white); }
+  .btn-dark { background: var(--ink); color: var(--white); }
+  .btn-dark:hover { background: #333333; }
+  .btn-outline { background: transparent; color: var(--ink); border-color: var(--ink); }
+  .btn-outline:hover { background: var(--ink); color: var(--white); }
+  .btn-outline-white { background: transparent; color: var(--white); border-color: rgba(255,255,255,0.65); }
+  .btn-outline-white:hover { background: var(--white); color: var(--purple); border-color: var(--white); }
+  .btn-full { width: 100%; }
+
+  /* ===== Eyebrow / Pills ===== */
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: var(--r-pill);
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .eyebrow-purple { background: var(--purple-soft); color: var(--purple); }
+  .eyebrow-orange { background: rgba(255, 101, 36, 0.12); color: var(--orange-dark); }
+  .eyebrow-dark { background: var(--ink); color: var(--white); }
+
+  /* ===== Transparent Fixed Header over Full-Screen Hero ===== */
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: transparent;
+    border-bottom: 1px solid transparent;
+    transition: transform 0.35s var(--ease-brand), background-color 0.3s var(--ease-brand), border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  .site-header.is-hidden {
+    transform: translateY(-100%);
+  }
+  .site-header.scrolled {
+    background: rgba(243, 243, 242, 0.96);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom-color: rgba(28, 28, 28, 0.08);
+    box-shadow: 0 4px 20px rgba(28, 28, 28, 0.05);
+  }
+  .header-inner {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .logo img {
+    height: 34px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    transition: filter 0.3s ease;
+  }
+  .site-header.scrolled .logo img { filter: none; }
+  .primary-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+  .primary-nav a:not(.btn) {
+    font-family: var(--font-display);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--white);
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+    transition: color 0.2s ease, opacity 0.2s ease;
+  }
+  .primary-nav a:not(.btn):hover,
+  .primary-nav a[aria-current="page"] { color: var(--peach); }
+  .site-header.scrolled .primary-nav a:not(.btn) {
+    color: var(--ink);
+    text-shadow: none;
+  }
+  .site-header.scrolled .primary-nav a:not(.btn):hover,
+  .site-header.scrolled .primary-nav a[aria-current="page"] { color: var(--purple); }
+
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    padding: 8px;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .nav-toggle span {
+    width: 24px;
+    height: 2px;
+    background: var(--white);
+    border-radius: 2px;
+    display: block;
+    transition: background-color 0.25s ease;
+  }
+  .site-header.scrolled .nav-toggle span { background: var(--ink); }
+
+  /* ===== Full-screen photo Hero matching exact yourdailyreset.com ===== */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 100svh;
+    display: flex;
+    align-items: flex-end;
+    color: var(--white);
+    background: #1f1e1c;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    z-index: 0;
+    transform: scale(1.14) translate3d(0, 0, 0);
+    will-change: transform;
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(180deg, rgba(16, 16, 16, 0.52) 0%, rgba(0, 0, 0, 0.14) 30%, rgba(18, 18, 18, 0.62) 68%, rgba(18, 18, 18, 0.90) 100%);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding-top: clamp(96px, 14svh, 160px);
+    padding-bottom: clamp(48px, 8svh, 88px);
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  }
+  .hero-content h1 {
+    max-width: 1000px;
+    margin: 0 auto;
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: clamp(40px, 5.2vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--white);
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .hero-sub {
+    max-width: 860px;
+    margin: 18px auto 0;
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: clamp(17px, 1.65vw, 22px);
+    line-height: 1.45;
+    color: var(--white);
+  }
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 36px;
+    text-shadow: none;
+  }
+  .hero-ctas .btn { padding: 0 32px; }
+  .hero-ctas:hover .btn:not(:hover) { background: var(--white); color: var(--ink); }
+  .hero-ctas .btn:hover { background: var(--orange); color: var(--white); filter: none; }
+
+  /* Supporting hero copy & journey strip below full-bleed photo */
+  .hero-context {
+    background: var(--sand);
+    padding: 40px 0 48px;
+    border-bottom: 1px solid var(--line-light);
+    text-align: center;
+  }
+  .hero-context-copy {
+    max-width: 780px;
+    margin: 0 auto 28px;
+    font-family: var(--font-body);
+    font-size: 16.5px;
+    line-height: 1.62;
+    color: var(--ink-muted);
+  }
+  .hero-context-copy p + p { margin-top: 10px; }
+  .hero-grid { display: contents; }
+
+  /* Decorative editorial visual card in hero (kept hidden on main layout) */
+  .hero-visual {
+    background: var(--white);
+    border: 1px solid var(--line-light);
+    border-radius: var(--r-lg);
+    padding: 30px;
+    box-shadow: var(--shadow-sm);
+  }
+  .hero-visual-title {
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--purple);
+    margin-bottom: 18px;
+  }
+  .journey-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .journey-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    border-radius: var(--r-md);
+    background: var(--sand);
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .journey-num {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    flex-shrink: 0;
+    background: var(--purple);
+    color: var(--white);
+  }
+  .journey-item.orange .journey-num { background: var(--orange); }
+  .journey-item.dark .journey-num { background: var(--ink); }
+
+  /* ===== Prominent 4-Step Student Journey Flow (Uniform Orange) ===== */
+  .journey-flow {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+    align-items: stretch;
+    gap: 14px;
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  .journey-step {
+    background: var(--white);
+    border: 1px solid var(--line-light);
+    border-radius: var(--r-lg);
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 148px;
+    height: 100%;
+    transition: transform 0.3s var(--ease-brand), border-color 0.25s ease, box-shadow 0.3s ease;
+    position: relative;
+  }
+  .journey-step:hover {
+    transform: translateY(-4px);
+    border-color: var(--orange);
+    box-shadow: var(--card-lift);
+  }
+  .journey-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: 20px;
+    background: var(--orange);
+    color: var(--white);
+    margin-bottom: 14px;
+    flex-shrink: 0;
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .journey-step-label {
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+  .journey-connector {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--orange);
+    color: var(--white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 6px 16px rgba(255, 101, 36, 0.25);
+    flex-shrink: 0;
+    align-self: center;
+  }
+  @media (max-width: 900px) {
+    .journey-flow {
+      grid-template-columns: 1fr;
+      max-width: 420px;
+      gap: 10px;
+    }
+    .journey-connector {
+      margin: 0 auto;
+      transform: rotate(90deg);
+    }
+  }
+
+  /* ===== Why Re:Set Edge ===== */
+  .section {
+    padding: clamp(64px, 7.5vw, 104px) 0;
+  }
+  .section-sand { background: var(--sand); }
+  .section-white { background: var(--white); }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .why-copy h2 { margin-bottom: 22px; }
+  .why-copy p {
+    font-size: 16.5px;
+    line-height: 1.68;
+    color: var(--ink-muted);
+    margin-bottom: 16px;
+  }
+  .why-copy p strong { color: var(--ink); font-weight: 600; }
+  .why-stat-caption {
+    font-size: 13px;
+    color: var(--ink-muted);
+    margin-bottom: 16px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+  .stats-stack {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .stat-card {
+    background: var(--sand);
+    border: 1px solid var(--line-light);
+    border-radius: var(--r-lg);
+    padding: 28px 18px;
+    text-align: center;
+    transition: transform 0.3s var(--ease-brand), box-shadow 0.3s ease;
+  }
+  .stat-card:hover { transform: translateY(-4px); box-shadow: var(--card-lift); }
+  .stat-value {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-style: normal;
+    font-size: clamp(38px, 3.2vw, 48px);
+    line-height: 1.05;
+    color: var(--purple);
+    margin-bottom: 8px;
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .stat-card:nth-child(2) .stat-value { color: var(--orange); }
+  .stat-card:nth-child(3) .stat-value { color: var(--ink); }
+  .stat-label {
+    font-size: 13.5px;
+    line-height: 1.4;
+    color: var(--ink-muted);
+    font-weight: 500;
+  }
+
+  /* ===== 3 Programme Tiers ===== */
+  .section-intro {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 52px;
+  }
+  .section-intro h2 { margin-bottom: 12px; }
+  .section-intro p { font-size: 17px; color: var(--ink-muted); }
+
+  .tiers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+  }
+  .tier-card {
+    background: var(--white);
+    border: 1px solid var(--line-light);
+    border-radius: var(--r-lg);
+    padding: 36px 30px 32px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform 0.3s var(--ease-brand), box-shadow 0.3s ease;
+  }
+  .tier-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-lift);
+  }
+  /* Hero / Recommended tier: Accelerator */
+  .tier-card.tier-hero {
+    border: 2px solid var(--purple);
+    box-shadow: var(--card-lift);
+    transform: translateY(-10px);
+  }
+  .tier-card.tier-hero:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 22px 44px -14px rgba(126, 49, 208, 0.28);
+  }
+  .tier-card.tier-advantage {
+    border-color: var(--ink);
+  }
+  .tier-badge {
+    position: absolute;
+    top: -14px;
+    left: 30px;
+    padding: 6px 14px;
+    border-radius: var(--r-pill);
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .badge-purple { background: var(--purple); color: var(--white); }
+  .badge-dark { background: var(--ink); color: var(--white); }
+
+  .tier-name {
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .tier-tagline {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 300;
+    font-style: normal;
+    line-height: 1.3;
+    color: var(--purple);
+    margin-bottom: 18px;
+  }
+  .tier-advantage .tier-tagline { color: var(--orange-dark); }
+  .tier-core .tier-tagline { color: var(--ink); }
+
+  .tier-price {
+    font-family: var(--font-display);
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+  }
+  .tier-meta {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    margin-bottom: 8px;
+  }
+  .tier-seats {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--orange-dark);
+    background: var(--peach-soft);
+    border: 1px solid var(--peach);
+    padding: 4px 10px;
+    border-radius: var(--r-pill);
+    margin-bottom: 18px;
+    width: fit-content;
+  }
+  .tier-desc {
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--ink-muted);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--line-light);
+  }
+  .tier-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+    flex: 1;
+  }
+  .tier-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  .tier-features .check {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--purple-soft);
+    color: var(--purple);
+    font-weight: 800;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .tier-advantage .tier-features .check {
+    background: rgba(255, 101, 36, 0.14);
+    color: var(--orange-dark);
+  }
+  .tier-core .tier-features .check {
+    background: var(--sand);
+    color: var(--ink);
+  }
+  .tier-best-for {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--ink);
+    background: var(--sand);
+    border-radius: var(--r-sm);
+    padding: 12px 14px;
+    margin-bottom: 12px;
+  }
+  .tier-upgrade {
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: var(--ink-muted);
+    margin-bottom: 20px;
+    min-height: 36px;
+  }
+
+  /* ===== Comparison Table ===== */
+  .compare-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line-light);
+    border-radius: var(--r-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+  }
+  table.compare {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 640px;
+  }
+  table.compare thead th {
+    padding: 22px 18px;
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--sand);
+    border-bottom: 1px solid var(--line-light);
+    text-align: center;
+  }
+  table.compare thead th:first-child { text-align: left; width: 40%; }
+  table.compare thead th.col-hero {
+    background: var(--purple);
+    color: var(--white);
+  }
+  table.compare tbody td {
+    padding: 15px 18px;
+    font-size: 14.5px;
+    border-bottom: 1px solid var(--line-light);
+    text-align: center;
+    color: var(--ink);
+  }
+  table.compare tbody td:first-child {
+    text-align: left;
+    font-weight: 500;
+  }
+  table.compare tbody td.col-hero {
+    background: var(--purple-soft);
+    font-weight: 700;
+    color: var(--purple);
+  }
+  table.compare tbody td.dash { color: var(--line-soft); font-weight: 600; }
+  table.compare tbody tr.row-price td {
+    background: var(--sand);
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 700;
+    padding: 20px 18px;
+    border-bottom: none;
+  }
+  table.compare tbody tr.row-price td.col-hero {
+    background: var(--purple);
+    color: var(--white);
+  }
+  .tick { color: var(--purple); font-weight: 800; font-size: 17px; }
+  .tick-dark { color: var(--ink); font-weight: 800; font-size: 17px; }
+
+  /* ===== Visually Separate Standalone Consultation Band (Career Clarity Calls) ===== */
+  .clarity-section {
+    padding: 40px 0 clamp(64px, 7vw, 96px);
+    background: var(--white);
+  }
+  .clarity-card {
+    background: var(--peach-soft);
+    border: 1.5px solid var(--peach);
+    border-radius: var(--r-lg);
+    padding: clamp(32px, 4.5vw, 52px);
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 44px;
+    align-items: center;
+  }
+  .clarity-copy h2 {
+    font-size: clamp(26px, 2.8vw, 36px);
+    margin-bottom: 10px;
+  }
+  .clarity-sub {
+    font-family: var(--font-serif);
+    font-size: 23px;
+    font-weight: 300;
+    font-style: normal;
+    color: var(--orange-dark);
+    margin-bottom: 16px;
+  }
+  .clarity-copy p {
+    font-size: 15.5px;
+    color: var(--ink-muted);
+    line-height: 1.62;
+    margin-bottom: 20px;
+  }
+  .calls-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .call-box {
+    background: var(--white);
+    border: 1px solid rgba(255, 101, 36, 0.25);
+    border-radius: var(--r-md);
+    padding: 18px;
+  }
+  .call-box strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 14px;
+    color: var(--orange-dark);
+    margin-bottom: 6px;
+  }
+  .call-box p { font-size: 13.5px; line-height: 1.5; color: var(--ink); margin: 0; }
+  .clarity-notes {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13.5px;
+    color: var(--ink-muted);
+  }
+  .clarity-notes li::before {
+    content: "•";
+    color: var(--orange);
+    font-weight: 800;
+    margin-right: 8px;
+  }
+
+  .clarity-cta-box {
+    background: var(--white);
+    border: 1px solid rgba(255, 101, 36, 0.28);
+    border-radius: var(--r-lg);
+    padding: 32px 28px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+  }
+  .clarity-price {
+    font-family: var(--font-display);
+    font-size: 46px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .clarity-pay { font-size: 14px; color: var(--ink-muted); margin-bottom: 18px; }
+  .clarity-credit {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink);
+    background: var(--peach-soft);
+    border-radius: var(--r-sm);
+    padding: 12px 14px;
+    margin-top: 16px;
+    font-weight: 500;
+  }
+
+  /* ===== Closing Purple Banner ===== */
+  .closing-band {
+    background: var(--purple);
+    color: var(--white);
+    text-align: center;
+    padding: clamp(56px, 6.5vw, 88px) 0;
+  }
+  .closing-band h2 {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: clamp(30px, 3.6vw, 48px);
+    line-height: 1.2;
+    color: var(--white);
+    max-width: 820px;
+    margin: 0 auto 28px;
+  }
+
+  /* ===== FAQs ===== */
+  .faq-list {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  details.faq-item {
+    background: var(--white);
+    border: 1px solid var(--line-light);
+    border-radius: var(--r-md);
+    padding: 20px 24px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+  details.faq-item[open] {
+    border-color: var(--purple);
+    box-shadow: var(--shadow-sm);
+  }
+  details.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  details.faq-item summary::-webkit-details-marker { display: none; }
+  details.faq-item summary::after {
+    content: "+";
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--purple);
+    flex-shrink: 0;
+    transition: transform 0.25s var(--ease-brand);
+  }
+  details.faq-item[open] summary::after {
+    content: "×";
+  }
+  details.faq-item .faq-body {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink-muted);
+    max-width: 760px;
+  }
+  details.faq-item .faq-body a {
+    color: var(--purple);
+    text-decoration: underline;
+    font-weight: 500;
+  }
+
+  /* ===== Footer matching .site-footer ===== */
+  .site-footer {
+    background: var(--sand);
+    padding: 64px 0 32px;
+    border-top: 1px solid var(--line-light);
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--line-light);
+  }
+  .footer-logo { height: 38px; width: auto; margin-bottom: 18px; }
+  .socials { display: flex; gap: 12px; }
+  .socials a img { width: 28px; height: 28px; }
+  .footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--ink-muted);
+  }
+  .footer-links a:hover { color: var(--purple); }
+  .footer-contact h4 {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+  .footer-contact p { font-size: 14px; color: var(--ink-muted); line-height: 1.6; }
+  .footer-contact a { color: var(--purple); font-weight: 600; }
+  .footer-bottom {
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 1024px) {
+    .hero-grid, .why-grid, .clarity-card { grid-template-columns: 1fr; gap: 36px; }
+    .tiers-grid { grid-template-columns: 1fr; gap: 32px; }
+    .tier-card.tier-hero { transform: none; }
+    .tier-card.tier-hero:hover { transform: translateY(-4px); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    .primary-nav {
+      display: none;
+      position: absolute;
+      top: 76px;
+      left: 0;
+      right: 0;
+      background: var(--sand);
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 20px var(--gutter) 28px;
+      border-bottom: 1px solid var(--line-light);
+      gap: 16px;
+    }
+    .primary-nav.open { display: flex; }
+    .primary-nav.open a:not(.btn) { color: var(--ink); text-shadow: none; }
+    .nav-toggle { display: flex; }
+    .stats-stack { grid-template-columns: 1fr; }
+    .calls-grid { grid-template-columns: 1fr; }
+    .journey-ribbon { border-radius: var(--r-md); padding: 16px; font-size: 13px; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-copy h1 { font-size: clamp(36px, 9vw, 48px); }
+    .hero-actions .btn { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="https://yourdailyreset.com/" class="logo" aria-label="Re:Set">
+      <img src="https://yourdailyreset.com/wp-content/themes/reset-theme/assets/logo-trimmed.webp" alt="Re:Set — your everyday" width="182" height="43">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" onclick="document.getElementById('primary-nav').classList.toggle('open'); this.setAttribute('aria-expanded', document.getElementById('primary-nav').classList.contains('open'));">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primary-nav" class="primary-nav">
+      <a href="https://yourdailyreset.com/about/">About</a>
+      <a href="https://yourdailyreset.com/workplace/">Workplace</a>
+      <a href="https://yourdailyreset.com/edge/" aria-current="page">Re:Set Edge</a>
+      <a href="https://yourdailyreset.com/learning/">Learning &amp; Schools</a>
+      <a href="https://yourdailyreset.com/resources/">Resources</a>
+      <a href="#programmes" class="btn btn-purple btn-sm">Choose a Plan</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <img class="hero-bg" src="./assets/hero-atrium.jpg" alt="Young Indian graduate carrying a leather folio walking through a sunlit modern glass atrium">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <h1>From your first job application to your first 100 days at work.</h1>
+    <p class="hero-sub">Your degree gets you qualified. Re:Set Edge helps you turn those qualifications into career opportunities, with practical skills to get shortlisted, interview confidently and succeed at work.</p>
+    <div class="hero-ctas">
+      <a href="#programmes" class="btn btn-orange">Explore Programmes</a>
+      <a href="#clarity-calls" class="btn btn-white">Start With Two Calls</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Hero Context & Prominent Journey Progression ===== -->
+<section class="hero-context">
+  <div class="container">
+    <div class="hero-context-copy">
+      <p>Build a CV that communicates your value, learn how to approach recruiters, practise answering interview questions and prepare for the realities of your first job.</p>
+      <p>Designed for Indian students and graduates, with globally informed career-readiness training that goes beyond getting hired.</p>
+    </div>
+    <div class="journey-flow" aria-label="Journey progression">
+      <div class="journey-step">
+        <div class="journey-step-num">01</div>
+        <div class="journey-step-label">Get seen</div>
+      </div>
+      <div class="journey-connector" aria-hidden="true">&rarr;</div>
+      <div class="journey-step">
+        <div class="journey-step-num">02</div>
+        <div class="journey-step-label">Get shortlisted</div>
+      </div>
+      <div class="journey-connector" aria-hidden="true">&rarr;</div>
+      <div class="journey-step">
+        <div class="journey-step-num">03</div>
+        <div class="journey-step-label">Interview with confidence</div>
+      </div>
+      <div class="journey-connector" aria-hidden="true">&rarr;</div>
+      <div class="journey-step">
+        <div class="journey-step-num">04</div>
+        <div class="journey-step-label">Start strong at work</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3 Programme Tiers (Accelerator = Hero / Recommended) ===== -->
+<section class="section section-sand" id="programmes">
+  <div class="container">
+    <div class="section-intro">
+      <div class="eyebrow eyebrow-purple">Choose Your Programme</div>
+      <h2>Three ways to get hire-ready</h2>
+      <p>One-time payments with lifetime access to all three Core learning modules and the alumni community.</p>
+    </div>
+
+    <div class="tiers-grid">
+      <!-- Core -->
+      <article class="tier-card tier-core">
+        <div class="tier-name">Re:Set Edge Core</div>
+        <div class="tier-tagline">Build your career-ready foundation.</div>
+        <div class="tier-price">&#8377;2,500</div>
+        <div class="tier-meta">One-time payment &middot; Self-paced</div>
+        <p class="tier-desc">Learn how to build a stronger CV and personal brand, prepare for interviews and develop the communication, critical thinking and adaptability skills you will need in your first job.</p>
+        <ul class="tier-features">
+          <li><span class="check">&#10003;</span><span>Lifetime access to three interactive, 90-minute modules: Craft Your Personal Brand, Win the Interview and Navigate the First 100 Days.</span></li>
+          <li><span class="check">&#10003;</span><span>CV and portfolio templates with step-by-step guidance, ATS insights, LinkedIn and recruiter outreach guides, interview frameworks and psychology-backed stress-management tools.</span></li>
+          <li><span class="check">&#10003;</span><span>Leader Insight Series: talks and workshops with leaders across industry and academia on what employers look for and how to deliver it.</span></li>
+          <li><span class="check">&#10003;</span><span>Lifetime access to the Re:Set alumni community and a Re:Set Edge completion certificate upon completion.</span></li>
+        </ul>
+        <div class="tier-best-for">Best for independent learners who want a structured career-readiness foundation.</div>
+        <div class="tier-upgrade">Want more support? Upgrade within 30 days of purchase to Accelerator for &#8377;2,499 or Advantage for &#8377;7,499, subject to cohort availability.</div>
+        <a href="#REPLACE_CORE_2500_URL" class="btn btn-outline btn-full">Get Core for &#8377;2,500</a>
+      </article>
+
+      <!-- Accelerator (Hero / Recommended Tier) -->
+      <article class="tier-card tier-hero">
+        <div class="tier-badge badge-purple">Recommended</div>
+        <div class="tier-name">Re:Set Edge Accelerator</div>
+        <div class="tier-tagline">Practise for your next interview. Get feedback that helps you improve.</div>
+        <div class="tier-price">&#8377;4,999</div>
+        <div class="tier-meta">One-time payment &middot; Guided cohort</div>
+        <div class="tier-seats">Limited to 30 seats per cohort</div>
+        <p class="tier-desc">Turn your preparation into performance with live coaching, practical interview exercises and individual feedback on where you can improve before your next application or interview.</p>
+        <ul class="tier-features">
+          <li><span class="check">&#10003;</span><span><strong>Everything in Re:Set Edge Core.</strong></span></li>
+          <li><span class="check">&#10003;</span><span>Live group coaching: practise communicating your strengths, responding to interview questions and building confidence with guided exercises.</span></li>
+          <li><span class="check">&#10003;</span><span>One individual CV checklist review with actionable recommendations, delivered asynchronously.</span></li>
+          <li><span class="check">&#10003;</span><span>A mock interview with detailed video feedback to identify what works and what needs improvement.</span></li>
+          <li><span class="check">&#10003;</span><span>Re:Set Edge completion certificate.</span></li>
+        </ul>
+        <div class="tier-best-for">Best for students actively preparing for internships, placements or their first job.</div>
+        <div class="tier-upgrade">Upgrade to Re:Set Edge Advantage for an additional &#8377;5,000 within 30 days of purchase, subject to cohort availability.</div>
+        <a href="https://tagmango.app/b6f4a06b1d" target="_blank" rel="noopener" class="btn btn-purple btn-full">Join this month’s cohort</a>
+      </article>
+
+      <!-- Advantage (Most Comprehensive) -->
+      <article class="tier-card tier-advantage">
+        <div class="tier-badge badge-dark">Most Comprehensive</div>
+        <div class="tier-name">Re:Set Edge Advantage</div>
+        <div class="tier-tagline">Personalised support to get hired and start strong at work.</div>
+        <div class="tier-price">&#8377;9,999</div>
+        <div class="tier-meta">One-time payment &middot; Guided cohort</div>
+        <div class="tier-seats">Limited to 25 seats per cohort</div>
+        <p class="tier-desc">Get personalised guidance on your applications and interviews, then put your workplace skills to the test. Practise handling feedback, collaborating with colleagues and communicating with managers before your first day on the job.</p>
+        <ul class="tier-features">
+          <li><span class="check">&#10003;</span><span><strong>Everything in Re:Set Edge Accelerator.</strong></span></li>
+          <li><span class="check">&#10003;</span><span>The First Job Simulation: tackle real-world workplace challenges and receive a personalised performance scorecard.</span></li>
+          <li><span class="check">&#10003;</span><span>1:1 career support with detailed CV and job application reviews to strengthen how you present your experience and skills.</span></li>
+          <li><span class="check">&#10003;</span><span>Weekly accountability groups to help you stay consistent with your career goals and application efforts.</span></li>
+          <li><span class="check">&#10003;</span><span>Priority sharing of career opportunities: When relevant job openings, internships or recruitment leads come through Re:Set’s professional network, we’ll share them with Advantage participants first.</span></li>
+        </ul>
+        <div class="tier-best-for">Best for students who want personalised support throughout their transition from college to career.</div>
+        <div class="tier-upgrade">Our complete learning, practice and personalised career-support experience.</div>
+        <a href="https://tagmango.app/6e685740ba" target="_blank" rel="noopener" class="btn btn-dark btn-full">Join the next Advantage cohort</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Comparison Table ===== -->
+<section class="section section-white" id="compare">
+  <div class="container">
+    <div class="section-intro">
+      <h2>Compare the programmes</h2>
+      <p>Every feature side by side so you can pick the level of support that fits your stage.</p>
+    </div>
+
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead>
+          <tr>
+            <th>What’s included</th>
+            <th>Core</th>
+            <th class="col-hero">Accelerator</th>
+            <th>Advantage</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Lifetime access to 3 modules</td><td><span class="tick-dark">&#10003;</span></td><td class="col-hero"><span class="tick">&#10003;</span></td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Career resources and templates</td><td><span class="tick-dark">&#10003;</span></td><td class="col-hero"><span class="tick">&#10003;</span></td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Industry leader insights</td><td><span class="tick-dark">&#10003;</span></td><td class="col-hero"><span class="tick">&#10003;</span></td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Alumni community</td><td><span class="tick-dark">&#10003;</span></td><td class="col-hero"><span class="tick">&#10003;</span></td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Live group coaching</td><td class="dash">&mdash;</td><td class="col-hero"><span class="tick">&#10003;</span></td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Individual CV checklist review</td><td class="dash">&mdash;</td><td class="col-hero"><span class="tick">&#10003;</span></td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Mock interview and video feedback</td><td class="dash">&mdash;</td><td class="col-hero"><span class="tick">&#10003;</span></td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>First Job Simulation</td><td class="dash">&mdash;</td><td class="col-hero dash">&mdash;</td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Personalised performance scorecard</td><td class="dash">&mdash;</td><td class="col-hero dash">&mdash;</td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>1:1 career support</td><td class="dash">&mdash;</td><td class="col-hero dash">&mdash;</td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Detailed application reviews</td><td class="dash">&mdash;</td><td class="col-hero dash">&mdash;</td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Weekly accountability groups</td><td class="dash">&mdash;</td><td class="col-hero dash">&mdash;</td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Priority sharing of career opportunities</td><td class="dash">&mdash;</td><td class="col-hero dash">&mdash;</td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr><td>Completion certificate</td><td><span class="tick-dark">&#10003;</span></td><td class="col-hero"><span class="tick">&#10003;</span></td><td><span class="tick-dark">&#10003;</span></td></tr>
+          <tr class="row-price">
+            <td>One-time investment</td>
+            <td>&#8377;2,500</td>
+            <td class="col-hero">&#8377;4,999</td>
+            <td>&#8377;9,999</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Standalone Consultation (Visually Separate from the 3 Tiers) ===== -->
+<section class="clarity-section" id="clarity-calls">
+  <div class="container">
+    <div class="clarity-card">
+      <div class="clarity-copy">
+        <div class="eyebrow eyebrow-orange">Limited-Time Offer</div>
+        <h2>Not sure which is right for you? Start with two calls.</h2>
+        <div class="clarity-sub">Career Clarity Calls &mdash; Get clear on your next career move.</div>
+        <p>Not sure what to work on first? Get personalised guidance on your CV, applications or career direction through two private calls, with practical next steps.</p>
+
+        <div class="calls-grid">
+          <div class="call-box">
+            <strong>Call 1 (15 minutes)</strong>
+            <p>Identify what’s holding you back and get actionable guidance from Re:Set’s founder Aakanksha Tangri.</p>
+          </div>
+          <div class="call-box">
+            <strong>Call 2 (15 minutes)</strong>
+            <p>Review your progress with Aakanksha, refine your approach and plan your next steps.</p>
+          </div>
+        </div>
+
+        <ul class="clarity-notes">
+          <li>Personalised feedback on your CV, applications or career questions.</li>
+          <li>Booking link delivered directly to your inbox.</li>
+          <li>These calls are a standalone consultation and don’t include Re:Set Edge modules.</li>
+          <li>Limited appointments available on a first-come, first-served basis.</li>
+        </ul>
+      </div>
+
+      <div class="clarity-cta-box">
+        <div class="clarity-price">&#8377;750</div>
+        <div class="clarity-pay">One-time payment &middot; Standalone consultation</div>
+        <a href="https://tagmango.app/2308474628" target="_blank" rel="noopener" class="btn btn-orange btn-lg btn-full">Book my two calls</a>
+        <div class="clarity-credit">Your &#8377;750 is credited towards any Re:Set Edge programme if you enrol within seven days of your second call.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Why Re:Set Edge? ===== -->
+<section class="section section-sand" id="why">
+  <div class="container why-grid">
+    <div class="why-copy">
+      <h2>Why Re:Set Edge?</h2>
+      <p>Built to global standards and designed for Indian realities. Our curriculum draws on Re:Set’s work with leading organisations, including <strong>Fortune 500 companies</strong>, and brings together employer insights, practical career tools and psychology-informed learning.</p>
+      <p>Designed by Re:Set founder <strong>Aakanksha Tangri</strong>, a Columbia University and University of Toronto graduate, Forbes Middle East 30 Under 30 honouree and former journalist with CNN and VICE News in North America.</p>
+    </div>
+
+    <div>
+      <div class="why-stat-caption">Across Re:Set’s wider programmes:</div>
+      <div class="stats-stack">
+        <div class="stat-card" style="background: var(--white);">
+          <div class="stat-value" data-count>4.9/5</div>
+          <div class="stat-label">average rating</div>
+        </div>
+        <div class="stat-card" style="background: var(--white);">
+          <div class="stat-value" data-count>98%</div>
+          <div class="stat-label">report tangible change</div>
+        </div>
+        <div class="stat-card" style="background: var(--white);">
+          <div class="stat-value" data-count>100%</div>
+          <div class="stat-label">would recommend Re:Set to a friend or colleague</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Closing Statement Band ===== -->
+<section class="closing-band">
+  <div class="container">
+    <h2>Getting hired is just the beginning. Re:Set Edge prepares you for what comes next, too.</h2>
+    <a href="#programmes" class="btn btn-outline-white btn-lg">Explore Programmes</a>
+  </div>
+</section>
+
+<!-- ===== FAQs ===== -->
+<section class="section section-white" id="faqs">
+  <div class="container">
+    <div class="section-intro">
+      <h2>Frequently asked questions</h2>
+      <p>Clear answers before you enrol.</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Who is Re:Set Edge for?</summary>
+        <div class="faq-body">Indian college students, recent graduates and early-career professionals preparing for internships, placements or their first job. You can start even if you have no work experience or are unsure where to begin.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How is Re:Set Edge different from other placement or soft-skills courses?</summary>
+        <div class="faq-body">It is a structured career-readiness programme that covers the entire transition from education to employment: building your personal brand, navigating interviews and succeeding in your first 100 days at work. It combines globally informed employer expectations, practical tools and psychology-informed techniques, designed around the realities of Indian students.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Which programme should I choose?</summary>
+        <div class="faq-body">Choose Core if you want to build your foundations independently. Choose Accelerator if you are actively applying and want live practice and individual feedback. Choose Advantage if you want more personalised career support, accountability and a chance to practise real workplace situations. If you are unsure, start with Career Clarity Calls.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>I have never had an internship or job. Will this help me?</summary>
+        <div class="faq-body">Yes. You will learn how to identify and communicate transferable skills from coursework, projects, volunteering, college activities and other experiences, even if you have never held a formal job.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Do I need to be fluent in English or confident in interviews?</summary>
+        <div class="faq-body">No. The programme is designed to help you develop professional communication and confidence, not to assume you already have them. It focuses on communicating clearly and presenting your strengths, rather than having a perfect accent.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How much time will I need to complete the programme?</summary>
+        <div class="faq-body">Core includes three self-paced, interactive 90-minute modules (4.5 hours of core learning), plus resources and exercises you can complete at your own pace. Accelerator and Advantage also include scheduled activities and time for practice.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What does lifetime access include?</summary>
+        <div class="faq-body">All three programmes include lifetime access to the Core learning modules and alumni community. Live coaching, mock interviews, individual support and other cohort-based benefits are separate from lifetime access.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What happens if I miss a live session?</summary>
+        <div class="faq-body">Live activities in Accelerator and Advantage run on a cohort schedule. If you’re already enrolled, you’ll receive a recording post the session. Check the dates and ask the team about make-up or recording options if you have exams, classes or other commitments.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Will I receive a certificate?</summary>
+        <div class="faq-body">Yes. A Re:Set Edge completion certificate is included in all three programmes upon completion of the programme requirements.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Does Re:Set Edge guarantee a job or internship?</summary>
+        <div class="faq-body">No. Re:Set Edge is a career-readiness programme, not a recruitment or placement agency. We help you strengthen your applications, interview skills and workplace readiness. Hiring decisions remain with employers.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What does priority access to career opportunities mean?</summary>
+        <div class="faq-body">If relevant job openings, internships or recruitment leads come through Re:Set’s professional network, Advantage participants will be prioritised when we share them. This is not guaranteed access to employers, interviews, referrals or job offers.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Can I upgrade after I enrol?</summary>
+        <div class="faq-body">Yes. Within 30 days of your purchase, you can upgrade from Core to Accelerator for &#8377;2,499, from Core to Advantage for &#8377;7,499, or from Accelerator to Advantage for &#8377;5,000, paying only the difference, subject to cohort availability.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do the Career Clarity Calls work?</summary>
+        <div class="faq-body">You get two private 15-minute calls with Re:Set founder Aakanksha Tangri. The first helps identify your immediate career challenges and next steps; the second reviews your progress and refines your plan. The calls are standalone and do not include the learning modules. If you enrol in any Re:Set Edge programme within seven days of your second call, your &#8377;750 is credited towards that purchase.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Is the price a subscription? What about refunds?</summary>
+        <div class="faq-body">No. Each programme is a one-time purchase. Review the final payable amount and cancellation and refund terms at checkout before enrolling. If you have questions about the applicable terms, contact the Re:Set team at <a href="mailto:hello@yourdailyreset.com">hello@yourdailyreset.com</a>.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="https://yourdailyreset.com/wp-content/themes/reset-theme/assets/logo-trimmed.webp" alt="Re:Set — your everyday" class="footer-logo" width="192" height="45">
+        <div class="socials">
+          <a href="https://www.linkedin.com/company/resetyoureveryday" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="https://yourdailyreset.com/wp-content/themes/reset-theme/assets/social-linkedin.webp" alt="LinkedIn"></a>
+          <a href="https://www.instagram.com/resetyoureveryday" target="_blank" rel="noopener" aria-label="Instagram"><img src="https://yourdailyreset.com/wp-content/themes/reset-theme/assets/social-instagram.webp" alt="Instagram"></a>
+          <a href="https://x.com/ReSet_Everyday" target="_blank" rel="noopener" aria-label="X"><img src="https://yourdailyreset.com/wp-content/themes/reset-theme/assets/social-x.webp" alt="X"></a>
+          <a href="https://www.youtube.com/@resetyoureveryday" target="_blank" rel="noopener" aria-label="YouTube"><img src="https://yourdailyreset.com/wp-content/themes/reset-theme/assets/social-youtube.webp" alt="YouTube"></a>
+        </div>
+      </div>
+
+      <nav class="footer-links">
+        <a href="https://yourdailyreset.com/about/">About us</a>
+        <a href="https://yourdailyreset.com/workplace/">Workplace Performance Solutions</a>
+        <a href="https://yourdailyreset.com/edge/">Re:Set Edge for career readiness</a>
+        <a href="https://yourdailyreset.com/learning/">Learning &amp; School Advisory</a>
+        <a href="https://yourdailyreset.com/resources/">Resources</a>
+        <a href="https://yourdailyreset.com/contact/">Contact us</a>
+      </nav>
+
+      <div class="footer-contact">
+        <h4>Questions before enrolling?</h4>
+        <p>Reach out to the Re:Set team at<br><a href="mailto:hello@yourdailyreset.com">hello@yourdailyreset.com</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Re:Set. All rights reserved.</span>
+      <span><a href="https://yourdailyreset.com/terms/">Terms and conditions</a> &middot; <a href="https://yourdailyreset.com/privacy/">Privacy policy</a></span>
+    </div>
+  </div>
+</footer>
+
+  <script src="./js/lenis.min.js"></script>
+  <script>
+    (function () {
+      var header = document.querySelector('.site-header');
+      var heroBg = document.querySelector('.hero-bg');
+      var heroSection = document.querySelector('.hero');
+      var lastY = window.scrollY || 0;
+      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function updateScrollUI(y) {
+        if (y > 40) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+          header.classList.remove('is-hidden');
+        }
+
+        // Auto-hide header on scroll down, reveal on scroll up (matching yourdailyreset.com)
+        if (y > 180 && y > lastY + 4) {
+          header.classList.add('is-hidden');
+        } else if (y < lastY - 4) {
+          header.classList.remove('is-hidden');
+        }
+        lastY = y;
+
+        // Subtle hero parallax (0.12 speed, matching string-parallax="0.12")
+        if (heroBg && heroSection && !prefersReduced) {
+          var h = heroSection.offsetHeight || window.innerHeight;
+          if (y <= h * 1.2) {
+            var offset = y * 0.12;
+            heroBg.style.transform = 'scale(1.14) translate3d(0, ' + offset.toFixed(2) + 'px, 0)';
+          }
+        }
+      }
+
+      // Exact Lenis smooth scroll configuration from yourdailyreset.com main-BAPhl0NO.js
+      if (!prefersReduced && typeof Lenis === 'function') {
+        var lenis = window.lenis = new Lenis({
+          duration: 1.1,
+          easing: function (e) { return 1 - Math.pow(1 - e, 4); },
+          smoothWheel: true
+        });
+
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        lenis.on('scroll', function (e) {
+          updateScrollUI(e.scroll);
+        });
+
+        document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(function (link) {
+          link.addEventListener('click', function (ev) {
+            var target = document.querySelector(link.getAttribute('href'));
+            if (!target) return;
+            ev.preventDefault();
+            var top = 0;
+            for (var el = target; el; el = el.offsetParent) top += el.offsetTop;
+            var headerH = header.offsetHeight || 76;
+            lenis.scrollTo(top - (top > window.scrollY ? 24 : headerH + 24));
+          });
+        });
+      } else {
+        window.addEventListener('scroll', function () {
+          updateScrollUI(window.scrollY || 0);
+        }, { passive: true });
+      }
+
+      updateScrollUI(window.scrollY || 0);
+
+      // Exact [data-count] quartic count-up from yourdailyreset.com (1400ms, threshold 0.6)
+      var counters = document.querySelectorAll('[data-count]');
+      if (counters.length && 'IntersectionObserver' in window) {
+        var countObs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            countObs.unobserve(el);
+            if (prefersReduced) return;
+            var match = el.textContent.trim().match(/^([\d.]+)(.*)$/);
+            if (!match) return;
+            var targetVal = parseFloat(match[1]);
+            var suffix = match[2];
+            var decimals = (match[1].split('.')[1] || '').length;
+            var duration = 1400;
+            var start = performance.now();
+            function tick(now) {
+              var progress = Math.min((now - start) / duration, 1);
+              var eased = 1 - Math.pow(1 - progress, 4);
+              el.textContent = (targetVal * eased).toFixed(decimals) + suffix;
+              if (progress < 1) requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+          });
+        }, { threshold: 0.6 });
+        counters.forEach(function (el) { countObs.observe(el); });
+      }
+    })();
+  </script>
+</body>
+</html>
